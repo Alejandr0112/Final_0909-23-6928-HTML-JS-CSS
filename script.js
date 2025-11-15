@@ -5,7 +5,7 @@ document.getElementById("calcular").addEventListener("click", function() {
     const resultado = document.getElementById("resultado");
 
     if (!precio || !cantidad || precio <= 0 || cantidad <= 0) {
-        resultado.textContent = "Por favor ingresa precio y cantidad validos";
+        resultado.textContent = "Por favor, ingresa precio y cantidad válidos";
         return;
     }
 
