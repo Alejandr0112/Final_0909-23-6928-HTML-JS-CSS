@@ -1,5 +1,5 @@
 body {
-    background-color: #c9f7c3; 
+    background-color: #daba89; 
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     display: flex;
@@ -14,7 +14,7 @@ h1 {
 }
 
 .container {
-    background-color: #aee8a5; 
+    background-color: #98d48e; 
     padding: 30px;
     width: 350px;
     border-radius: 15px;
