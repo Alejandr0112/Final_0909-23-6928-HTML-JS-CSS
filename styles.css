@@ -1,6 +1,5 @@
-/* Fondo general */
 body {
-    background-color: #c9f7c3; /* Verde pastel claro */
+    background-color: #c9f7c3; 
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     display: flex;
@@ -8,16 +7,14 @@ body {
     align-items: center;
 }
 
-/* Título */
 h1 {
     margin-top: 40px;
     font-size: 32px;
     font-weight: bold;
 }
 
-/* Contenedor principal */
 .container {
-    background-color: #aee8a5; /* Verde más oscuro que el fondo */
+    background-color: #aee8a5; 
     padding: 30px;
     width: 350px;
     border-radius: 15px;
@@ -25,7 +22,6 @@ h1 {
     box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
 }
 
-/* Labels e inputs */
 form label {
     font-size: 16px;
     font-weight: bold;
@@ -40,7 +36,6 @@ form input {
     border: 1px solid #8fcf86;
 }
 
-/* Botón */
 button {
     width: 100%;
     padding: 10px;
@@ -56,7 +51,6 @@ button:hover {
     background-color: #1545b1;
 }
 
-/* Resultado */
 .resultado {
     margin-top: 15px;
     font-size: 18px;
