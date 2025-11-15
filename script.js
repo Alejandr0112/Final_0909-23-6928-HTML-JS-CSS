@@ -10,5 +10,5 @@ document.getElementById("calcular").addEventListener("click", function() {
     }
 
     const total = precio * cantidad;
-    resultado.textContent = `Cliente: ${nombre || "SinIdentificar"} - total a pagar: Q${total}`;
+    resultado.textContent = `Cliente: ${nombre || "Usuario Anónimo"} - total a pagar: Q${total}`;
 });
